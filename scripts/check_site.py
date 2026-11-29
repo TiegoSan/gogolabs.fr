@@ -16,6 +16,7 @@ from urllib.request import Request, urlopen
 
 
 EXPECTED_ROUTES = {
+    "/gogoptagent/api/": "gogoptagent/api/index.html",
     "/": "index.html",
     "/support/": "support/index.html",
     "/support.html": "support.html",

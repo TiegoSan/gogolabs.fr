@@ -104,3 +104,18 @@ header>.gogopass-login{font-size:14px;color:#c4b2e8;white-space:nowrap}@media(ma
 .agent-explanation p{font-size:14px;line-height:1.75;color:#aaa4b6;margin:0 0 16px}
 .agent-explanation a{font-size:12px;line-height:1.6;color:#d6c4ef;text-decoration:underline;text-underline-offset:4px}
 @media(max-width:760px){.agent-final{grid-template-columns:1fr;gap:22px}}
+
+/* Five natural reading sections; proximity never traps long content. */
+html{scroll-snap-type:y proximity;scroll-padding-top:20px}
+main>section{scroll-snap-align:start;scroll-snap-stop:normal;scroll-margin-top:20px}
+.agent-final{border:1px solid #30303e;border-radius:18px;background:linear-gradient(125deg,#1b1925,#10131b);padding:44px;gap:48px;margin:24px 0 64px}
+.agent-final .agent-subtitle{max-width:24ch}
+.agent-final .agent-explanation p{margin-top:0}
+.agent-final .agent-explanation a{display:inline-block;padding:12px 18px;border:1px solid #585165;border-radius:9px;background:#ffffff06;color:#eee9ff;text-decoration:none}
+.agent-final .agent-explanation a:hover{background:#ffffff10}
+.agent-final .agent-explanation a:focus-visible{outline:2px solid #baa8ed;outline-offset:4px}
+.hero .actions{flex-wrap:wrap}
+@media(max-width:760px){.agent-final{padding:26px 22px;gap:20px;margin:20px 0 44px}.agent-final .agent-subtitle{max-width:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-snap-type:none}}
+/* Include the header in the first resting position, so returning to the top reaches zero. */
+main>.hero{scroll-margin-top:200px}
