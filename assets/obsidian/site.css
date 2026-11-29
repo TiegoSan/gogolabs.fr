@@ -66,3 +66,11 @@ body{background:var(--bg);color:var(--fg)}:root{--bg:#090b10;--fg:#f3f4fa;--acce
 @media(max-width:1100px){.a .hybrid-hero{padding-left:10px;padding-right:10px}.a .hybrid-hero .hero-copy{padding-left:20px}.a .hybrid-hero h2{font-size:52px;letter-spacing:-2.4px}.a .hybrid-hero .hero-logo{width:185px;height:185px}.a .hybrid-hero h1{font-size:43px}.a .hybrid-hero .eyebrow{font-size:10px}.a .hybrid-hero .lead{font-size:17px}.a .hybrid-hero .actions{font-size:13px;gap:16px}}
 @media(max-width:800px) and (min-width:651px){.a .hybrid-hero{grid-template-columns:1.1fr .9fr;gap:15px;padding:20px 0;min-height:580px}.a .hybrid-hero .hero-copy{padding-left:10px}.a .hybrid-hero h2{font-size:44px;letter-spacing:-2px}.a .hybrid-hero .hero-visual{transform:none}.a .hybrid-hero .hero-logo{width:150px;height:150px}.a .hybrid-hero h1{font-size:35px}.a .hybrid-hero .actions{font-size:12px;gap:12px}}
 @media(max-width:650px){.a .hybrid-hero{padding:40px 0 30px;gap:32px;min-height:0!important}.a .hybrid-hero .hero-copy{padding-left:10px;padding-right:5px}.a .hybrid-hero h2{font-size:45px;letter-spacing:-2px}.a .hybrid-hero .lead{font-size:16px}.a .hybrid-hero .hero-visual{transform:none}.a .hybrid-hero .identity{width:90%;max-width:310px;min-height:0;aspect-ratio:1;gap:8px}.a .hybrid-hero .hero-logo{width:160px;height:160px}.a .hybrid-hero h1{font-size:39px}.a .hybrid-hero .eyebrow{font-size:10px;letter-spacing:1.8px}#apps.section{padding-top:35px}}
+
+/* Keep account access available in narrow navigation. */
+nav .gogopass-login{white-space:nowrap}
+@media(max-width:760px){header{height:auto;min-height:100px;padding-top:14px;padding-bottom:14px;gap:12px;flex-wrap:wrap}header .header-label{display:none}nav{width:100%;justify-content:center;flex-wrap:wrap;gap:12px;font-size:12px}nav .contact{padding:9px 12px}}
+
+header>.gogopass-login{font-size:14px;color:#c4b2e8;white-space:nowrap}@media(max-width:760px){header>.gogopass-login{font-size:13px}}
+/* Share GogoStudio's violet surface behind the main logo and wordmark. */
+.a .hybrid-hero .identity{background:radial-gradient(ellipse at top,#49365966,#121019 75%);border-color:#ad88da59;box-shadow:0 18px 60px #0008,0 0 65px #b58cfa0a}
