@@ -93,3 +93,14 @@ header>.gogopass-login{font-size:14px;color:#c4b2e8;white-space:nowrap}@media(ma
 @media(max-width:760px){.a .hybrid-hero .identity:before{inset:-12% -12%}.a .hybrid-hero .identity:after{inset:-8% -10%}#apps .collection-header h2{font-size:32px;letter-spacing:-1px}}
 /* Contain the transparent light layers without widening the page on tablet. */
 .a .hybrid-hero{overflow:hidden}
+
+/* Approved series 02, option 02: Violet Wash. */
+.a .hybrid-hero .identity{border:0;border-radius:0;background:none;box-shadow:none;overflow:visible}
+.a .hybrid-hero .identity:before{display:block;inset:-4%;border:0;border-radius:0;transform:none;opacity:1;background:radial-gradient(ellipse at 50% 45%,#9a83c516,transparent 67%);filter:blur(18px);-webkit-mask-image:none;mask-image:none;box-shadow:none}
+.a .hybrid-hero .identity:after{display:none}
+.agent-final{display:grid;grid-template-columns:.85fr 1.15fr;gap:60px}
+.agent-final h2{font-size:clamp(28px,3vw,40px);letter-spacing:-1.3px;line-height:1.15;font-weight:550;margin:0}
+.agent-subtitle{font-size:16px;line-height:1.5;color:#b6a3df;margin:12px 0 0}
+.agent-explanation p{font-size:14px;line-height:1.75;color:#aaa4b6;margin:0 0 16px}
+.agent-explanation a{font-size:12px;line-height:1.6;color:#d6c4ef;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:760px){.agent-final{grid-template-columns:1fr;gap:22px}}
