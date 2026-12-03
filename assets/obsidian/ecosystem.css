@@ -30,3 +30,8 @@ html{scroll-padding-top:16px}
 #ecosystem .stage{display:block;min-height:0}#ecosystem .app,#ecosystem .hub{transform:none}
 
 @media(min-width:761px) and (max-height:850px){#ecosystem .app{width:220px}#ecosystem .app strong{overflow-wrap:normal}#ecosystem .app span{min-width:0}}
+
+/* Reserve a fourth row for the seventh card on narrow screens. */
+@media(max-width:760px){#ecosystem .stage{height:790px}}
+@media(min-width:761px) and (max-width:980px){#ecosystem .app{width:160px}}
+@media(min-width:761px){#ecosystem .stage{min-height:540px}}
